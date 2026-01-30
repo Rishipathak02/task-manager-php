@@ -56,4 +56,5 @@ This project uses server-side rendering with MVC approach.
 4. Tables will be created automatically
 
 ## Notes
-This project was created by Rishi PAthak
+This project was created by Rishi Pathak
+
